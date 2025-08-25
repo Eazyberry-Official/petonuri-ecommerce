@@ -1,0 +1,1 @@
+[01-Jul-2025 13:35:46 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 7.2.34. in /home2/yeekongn/public_html/harmonisbrush.com/ecommerce/vendor/composer/platform_check.php on line 24
